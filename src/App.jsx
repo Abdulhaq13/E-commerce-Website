@@ -209,7 +209,7 @@ function ProductCard({ product, addToCart }) {
 function Header() {
   return (
     <div
-      className="w-full h-[40vh] sm:h-[60vh] md:h-[80vh] lg:h-[90vh] xl:h-[100vh] bg-cover bg-no-repeat"
+      className="w-full h-[30vh] sm:h-[60vh] md:h-[80vh] lg:h-[90vh] xl:h-[100vh] bg-cover bg-no-repeat"
       style={{ backgroundImage: `url(${hero})` }}
     ></div>
   );
